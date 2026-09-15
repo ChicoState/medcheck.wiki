@@ -15,6 +15,7 @@ He is very interested in leading a healthier lifestyle and improving himself to 
 **Scenario:** Bryce goes to the gym and feels that he could be pushing for higher weights but doesn’t have the energy to do so after his tiring work. He has heard his coworkers talking about a supplement called pre-workout and wants to try it out but has also heard of the many side effects. Due to his tight schedule, he doesn’t want to visit a doctor but wants to find out about any interactions specific to him quickly so he can continue being the beast he is without a second of time wasted.
 
 <img width="452" height="678" alt="image" src="https://github.com/user-attachments/assets/e38ff498-dd8d-4c78-afeb-f7c9d7061fe7" />
+
 **Keri**
 
 36 year old female from Scottsdale, AZ
