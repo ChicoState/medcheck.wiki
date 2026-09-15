@@ -1,0 +1,15 @@
+<img width="740" height="552" alt="crazy-sports-man-angry-expression_1194-1239" src="https://github.com/user-attachments/assets/fe29d152-6002-4902-abef-c89190357466" />
+
+**Bryce**
+
+29 year-old male in Los Angeles, California
+
+Lead Economist at HP
+
+Masters Degree in Economics
+
+Bryce dislikes his job and his kids. The only thing he looks forward to in his day is going to the gym and being an absolute beast. There is nothing he loves more than escaping to the gym to take out that anger from finding out Timmy got yet another D on his tests while Bryce pours plenty of money into his education. He doesn’t like wasting time because of his tight schedule, having to manage work, family, and the gym. 
+
+He is very interested in leading a healthier lifestyle and improving himself to get the maximum out of his workouts, so he is curious about supplements and vitamins that may benefit him. He doesn’t want to go out of his way to meet a doctor and would much rather find out what works for his gym goals quickly while not having any terrible reaction or interaction.
+
+**Scenario:** Bryce goes to the gym and feels that he could be pushing for higher weights but doesn’t have the energy to do so after his tiring work. He has heard his coworkers talking about a supplement called pre-workout and wants to try it out but has also heard of the many side effects. Due to his tight schedule, he doesn’t want to visit a doctor but wants to find out about any interactions specific to him quickly so he can continue being the beast he is without a second of time wasted.
