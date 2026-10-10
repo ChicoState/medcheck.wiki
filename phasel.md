@@ -7,7 +7,9 @@ This will help users avoid adverse effects form taking medications that interact
 creating initial design concepts.
 
 ## Methods
-Our first step in performing research for Medcheck was to analyze a selection of the current competitors in order to determine the areas in which they were successful, and the areas in which they could use improvement. 
+Our first step in performing research for Medcheck was to analyze a selection of the current competitors in order to determine the areas in which they were successful, and the areas in which they could use improvement. We accomplished this by performing a competitive analysis on set of four competitors. The selection of these competitors was done by performing a google search for "drug interaction checker" and taking the top results. We compared our competitors using the following categories: Strengths, Weaknesses, Quality level, Price, and Platform.
+
+For our second research method we performed a heuristic evaluation on what we believed to be our strongest competitor which was determined collectively as a group by using the results from our competitive analysis. 
 
 
 ## Findings
