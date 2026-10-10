@@ -14,7 +14,9 @@ For our second research method we performed a heuristic evaluation on what we be
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Through our first method of research, competitive analysis, we made discoveries into both strengths and weaknesses of our competitors. With Drugs.com, although their site was simple to use, there were alot of ads and subscriptions involved. Epocrates was very in-depth but was more meant for medical professionals. webMD, while free and had a decent drug interaction checker, did not store medications after you leave the page and was a bit more complex for the user. Finally, there is a primary physician which not only costs alot but has varying degrees of availability. Looking at all this we understood that there is a need for an easy to use drug checker that can save information and is free for users.
+
+With our second method of research, heuristic evaluation, we found specific areas that our main competitor "webMD" lacked in or was doing good in. This allowed us to determine what we would have to improve upon for MedCheck and what we can draw inspiration from where webMD was already doing good in. For example, webMD was littered with health articles that took away from its main function or was annoying to deal with while trying to use the drug checker.
 
 ## Conclusions
 
