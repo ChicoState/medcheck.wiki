@@ -38,18 +38,12 @@ Gerald spends his days sitting on the couch watching TV. He loves eating meatloa
 
 **Bryce**
 
-***
-
 Bryce goes to the gym and feels that he could be pushing for higher weights but doesn’t have the energy to do so after his tiring work. He has heard his coworkers talking about a supplement called pre-workout and wants to try it out but has also heard of the many side effects. Due to his tight schedule, he doesn’t want to visit a doctor but wants to find out about any interactions specific to him quickly so he can continue being the beast he is without a second of time wasted.
 
 **Keri**
 
-***
-
 Since Keri is responsible for Jame’s medications, she has to make sure that her son’s daycare and other caregivers have accurate information about what he takes. To do this, Keri shares a note with the list, but often the day care loses it. Keri would like to find a less volatile way of sharing this information so that the daycare can easily find and stop losing it.
 
 **Gerald Musker**
-
-***
 
 Gerald is sitting on the couch watching television. He is watching one of his favorite movies and gets so enthralled with it that he forgets to take his medications. Gerald wakes up the next day and looks at his medication and realizes that he forgot to take it last night. Since he lives by himself there is no one to remind him to take his medication if he forgets. Gerald really wishes there was some way to tackle this problem.
