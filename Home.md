@@ -10,7 +10,7 @@ avoid negative interactions with their medications.
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](personas/)
+* [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
