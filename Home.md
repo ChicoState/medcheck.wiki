@@ -8,6 +8,7 @@ and help users to remember to take their medicaitons.
 ## UX Team Members
 
 * **[Erick Carrillo](https://erckcarrillo.github.io/ux-ErckCarrillo/)** - !!!List of contributions!!!
+* **[Dulina Liyanage](https://DulinaL.github.io/ux-ErckCarrillo/)** - !!!List of contributions!!!
 
 # User-Centered Design Artifacts
 
