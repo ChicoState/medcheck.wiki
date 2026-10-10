@@ -22,7 +22,7 @@ and help users to remember to take their medicaitons.
 
 !!!Put phase I Executive Summary here!!!
 
-[Full phase I report](phase1/)
+[Full phase I report](phasel/)
 
 # Phase II: Refining interaction and designing wireframes
 
