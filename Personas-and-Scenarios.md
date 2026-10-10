@@ -1,3 +1,5 @@
+# Personas
+
 <img width="740" height="552" alt="crazy-sports-man-angry-expression_1194-1239" src="https://github.com/user-attachments/assets/fe29d152-6002-4902-abef-c89190357466" />
 
 **Bryce**
@@ -38,3 +40,13 @@ Gerald spends his days sitting on the couch watching TV. He loves eating meatloa
 
 Scenario: Gerald is sitting on the couch watching television. He is watching one of his favorite movies and gets so enthralled with it that he forgets to take his medications. Gerald wakes up the next day and looks at his medication and realizes that he forgot to take it last night. Since he lives by himself there is no one to remind him to take his medication if he forgets. Gerald really wishes there was some way to tackle this problem.
 
+# Scenarios
+
+**Bryce**
+**Scenario:** Bryce goes to the gym and feels that he could be pushing for higher weights but doesn’t have the energy to do so after his tiring work. He has heard his coworkers talking about a supplement called pre-workout and wants to try it out but has also heard of the many side effects. Due to his tight schedule, he doesn’t want to visit a doctor but wants to find out about any interactions specific to him quickly so he can continue being the beast he is without a second of time wasted.
+
+**Keri**
+**Scenario:** Since Keri is responsible for Jame’s medications, she has to make sure that her son’s daycare and other caregivers have accurate information about what he takes. To do this, Keri shares a note with the list, but often the day care loses it. Keri would like to find a less volatile way of sharing this information so that the daycare can easily find and stop losing it.
+
+**Gerald Musker**
+**Scenario:** Gerald is sitting on the couch watching television. He is watching one of his favorite movies and gets so enthralled with it that he forgets to take his medications. Gerald wakes up the next day and looks at his medication and realizes that he forgot to take it last night. Since he lives by himself there is no one to remind him to take his medication if he forgets. Gerald really wishes there was some way to tackle this problem.
