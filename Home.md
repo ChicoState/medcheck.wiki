@@ -1,8 +1,9 @@
 # MedCheck
 
-MedCheck is a web-based drug interaction checker that is meant to help people check whether their current
-medications interact with any other medications or supplements they plan to take. This will help people
-avoid negative interactions with their medications.
+MedCheck is a web-based drug interaction checker that is meant to help users determine whether their current medications interact with any other medications or supplements that they plan to take, as well as
+help keep a record of all medications that a user currently takes and remind them when to take their 
+medications. Medcheck will help prevent users from experiencing negative affects from drug interactions
+and help users to remember to take their medicaitons.
 
 ## UX Team Members
 
