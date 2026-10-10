@@ -11,6 +11,8 @@ Our first step in performing research for Medcheck was to analyze a selection of
 
 For our second research method we performed a heuristic evaluation on what we believed to be our strongest competitor which was determined collectively as a group by using the results from our competitive analysis. We determined that WebMDs' "Drug Checker" was our strongest competitor. The point of performing a heuristic evaluation was to assess how well our competitors user interface performed against a set of common UI principles, or heuristics. The set of heuristics that we used was sourced from our classes canvas site. For each heuristic in our set, we rated the competitor on a scale from 1-10. For any heuristic where the competitor received a score less than 8, we included a comment on what exactly the competitor did to obtain that score. Each member of the UX team performed their heuristic evaluation separately before comparing it with the other members and discussing scores in order to create a heuristic evaluation that represented our scores as a group.
 
+After performing research regarding our competition we then created user personas and user stories in order to help us gain more insight into how our users would use our application and in what context they would use it. Each one of the UX team member created their own detailed user persona tailored to a specific user demographic and an accompanying user story that displayed a situation where their persona could benefit from our application.
+
 
 ## Findings
 
