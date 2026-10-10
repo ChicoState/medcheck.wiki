@@ -11,7 +11,7 @@ avoid negative interactions with their medications.
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](Personas-and-Scenarios/)
-* [Sketches and Diagrams](sketches/)
+* [Sketches and Diagrams](Sketches-and-Diagrams/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
 
