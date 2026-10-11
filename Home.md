@@ -23,7 +23,9 @@ and help users to remember to take their medicaitons.
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+* Competitive analysis revealed that all **competitors lacked a way to save medications**
+    * Most competitors were free but had crowded homepages
+* Heuristic evaluation showed that our main compet
 
 [Full phase I report](phasel/)
 
