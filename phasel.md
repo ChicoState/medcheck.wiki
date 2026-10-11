@@ -28,4 +28,4 @@ From our Competitive analysis we discovered that all our competitors lacked a wa
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+One caveat for our research is that our personas and user stories where not supported by research but rather by what we as team thought that possible users would look like and what they would want. Another caveat associated with our research is that we are not UX designers so we lack some of the knowledge that is needed to effectively perform the research methods and interpret the results. We were also limited by a lack of time since our first phase was limited to 4 weeks.
