@@ -7,7 +7,7 @@ and help users to remember to take their medicaitons.
 
 ## UX Team Members
 
-* **[Erick Carrillo](https://erckcarrillo.github.io/ux-ErckCarrillo/)** - !!!List of contributions!!!
+* **[Erick Carrillo](https://erckcarrillo.github.io/ux-ErckCarrillo/)** - Competitive analysis, heuristic evaluation, personas/scenarios
 * **[Dulina Liyanage](https://dulinal.github.io/ux-DulinaL/)** - !!!List of contributions!!!
 * **[Rainier Ring ](https://irainy22.github.io/ux-iRainy22/)** - !!!List of contributions!!!
 
