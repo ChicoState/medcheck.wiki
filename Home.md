@@ -33,6 +33,7 @@ and help users to remember to take their medicaitons.
     * we discovered that users would benefit from **a way to get notified of medications that they need to take** as well as a *simple uncluttered interface**
 
     * Sketches allowed us to combine the findings from our research into visual aids that we can use to further refine our design ideas
+
 [Full phase I report](phasel/)
 
 # Phase II: Refining interaction and designing wireframes
