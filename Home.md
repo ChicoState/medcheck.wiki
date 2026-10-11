@@ -9,6 +9,8 @@ and help users to remember to take their medicaitons.
 
 * **[Erick Carrillo](https://erckcarrillo.github.io/ux-ErckCarrillo/)** - !!!List of contributions!!!
 * **[Dulina Liyanage](https://dulinal.github.io/ux-DulinaL/)** - !!!List of contributions!!!
+* **[Rainier Ring ](https://irainy22.github.io/ux-iRainy22/)** - !!!List of contributions!!!
+
 
 # User-Centered Design Artifacts
 
