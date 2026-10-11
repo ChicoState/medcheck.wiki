@@ -30,7 +30,7 @@ and help users to remember to take their medicaitons.
     * Does not follow standards and conventions because **typing a medication in and pressing enter will delete medication from search bar**
 
 * User personas and stories allowed us to determine **possible features for our application** that users would want
-    * we discovered that users would benefit from **a way to get notified of medications that they need to take** as well as a *simple uncluttered interface**
+    * we discovered that users would benefit from **a way to get notified of medications that they need to take** as well as a **simple uncluttered interface**
 
     * Sketches allowed us to combine the findings from our research into visual aids that we can use to further refine our design ideas
 
