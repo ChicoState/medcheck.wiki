@@ -24,7 +24,7 @@ The personas and user stories that we created allowed us to identify the context
 
 ## Conclusions
 
-From our Competitive analysis we discovered that all our competitors lacked a way for users to save medications. This finding showed us that this is a feature that we can implement into MedCheck in order to gain an advantage on our competitors. The findings from the heuristic evaluation of our main competitor revealed that we should focus on a simplified design and interface for MedCheck as well as offer better error prevention when searching for medications by asking for confirmation before deleting a searched medication. The personas and user stories allowed us to determine that users would benefit from being able to receive notifications for when to take their medications.
+From our Competitive analysis we discovered that all our competitors lacked a way for users to save medications. This finding showed us that this is a feature that we can implement into MedCheck in order to gain an advantage on our competitors. The findings from the heuristic evaluation of our main competitor revealed that we should focus on a simplified design and interface for MedCheck, as well as offer better error prevention when searching for medications by asking for confirmation before deleting a searched medication. The personas and user stories allowed us to determine that users would benefit from being able to receive notifications for when to take their medications.
 
 ## Caveats
 
