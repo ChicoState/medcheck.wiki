@@ -7,7 +7,7 @@ Divergent Sketch.jpg
 The above is a divergent sketch/draft of what the UI could look like for MedCheck. This image depict the different menus that a user may experience.
 
 
-<img width="2948" height="2278" alt="InProgPic" src="https://github.com/user-attachments/assets/859ae5d5-e722-409d-b3df-b827dd0804c6" />
+<img width="5712" alt="Divergent Sketch 2" src="https://github.com/user-attachments/assets/859ae5d5-e722-409d-b3df-b827dd0804c6" />
 Divergent Sketch 2nd.jpg
 
 The above is a second example sketch for the MedCheck UI.
