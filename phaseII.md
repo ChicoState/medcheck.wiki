@@ -1,1 +1,3 @@
-Phase II: Refining interaction and designing wireframes
+# Phase II: Refining interaction and designing wireframes
+
+## Introduction
