@@ -5,7 +5,7 @@ For this phase the UX team focused on implementing the findings from our previou
 specific medications. The UX team also focused on evaluating their preliminary application design by assessing its usability using several criteria.
 
 ## Methods
-
+For this phase one of the research methods we used was cognitive analysis. 
 ## Findings
 
 ## Conclusions
