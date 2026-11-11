@@ -6,7 +6,7 @@ specific medications. The UX team also focused on evaluating their preliminary a
 
 ## Methods
 For this phase, one of the research methods we used was a cognitive walkthrough. This research method was performed in order to assess the level of difficulty associated with completing certain tasks when using our application and to highlight any areas that could be improved. The cognitive walkthrough was performed on a set of wireframes that we constructed using the findings from our last phase. Two fellow students(n=2) volunteered to perform a cognitive walkthrough,taking on the roles of two of our personas, and attempted to complete the tasks
-outlined in each personas associated scenario.
+outlined in each personas associated scenario. The two student evaluators detailed the steps that they deemed necessary to complete their task, and for each step described what they thought their persona would think during that step.
 ## Findings
 
 ## Conclusions
