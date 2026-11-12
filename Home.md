@@ -39,8 +39,16 @@ and help users to remember to take their medicaitons.
 # Phase II: Refining interaction and designing wireframes
 
 **Executive Summary**
+For this sprint we focused on creating wireframes for our sketches and evaluating these wireframes for further user feedback.
 
-!!!Put phase II Executive Summary here!!!
+* **Created Wireframes** using sketches as a baseline
+
+* Cognitive Walkthroughs **revealed missing / problematic features**:
+
+    * Users were unable to save medications
+    * How to share a Users information was unclear
+
+* Created and altered wireframes to reflect evaluator feedback
 
 [Full phase II report](phaseII/)
 
