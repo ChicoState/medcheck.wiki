@@ -16,7 +16,7 @@ and help users to remember to take their medicaitons.
 
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](Sketches-and-Diagrams/)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](Wireframes/)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
