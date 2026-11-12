@@ -1,5 +1,5 @@
 ## Wireframes
-
+# Wireframe 1
 Figure 1 shows the wireframe for our websites homepage as well as the page to check for drug interactions
 <img width="1440" height="600" alt="Home page" src="https://github.com/user-attachments/assets/7c9757ef-6d3a-4415-9e54-f48361f199b8" />
 
