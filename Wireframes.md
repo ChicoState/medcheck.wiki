@@ -1,5 +1,7 @@
 ## Wireframes
 Figure 1 shows the wireframe for our websites homepage as well as the page to check for drug interactions
+<img width="1440" height="600" alt="Home page" src="https://github.com/user-attachments/assets/7c9757ef-6d3a-4415-9e54-f48361f199b8" />
+
 <img width="1440" height="600" alt="Account Creation" src="https://github.com/user-attachments/assets/6b6cd1d3-074c-4f58-87e7-b10889dc5fda" />
 Figure 2 shows the wireframe for adding medications to your saved medications
 <img width="1440" height="600" alt="Adding medication" src="https://github.com/user-attachments/assets/259b2c67-d04b-43a3-8803-6d83c4c9a687" />
@@ -13,7 +15,7 @@ Figure 3 shows the wireframe for all your saved medications
 
 <img width="1440" height="600" alt="Hamburger menu" src="https://github.com/user-attachments/assets/6bba6b83-04d8-4b1c-82de-1a1607aafbf2" />
 
-<img width="1440" height="600" alt="Home page" src="https://github.com/user-attachments/assets/7c9757ef-6d3a-4415-9e54-f48361f199b8" />
+
 
 <img width="1440" height="600" alt="Notification set" src="https://github.com/user-attachments/assets/861aaf0c-1a82-4fe5-a53f-d23444e3a629" />
 
