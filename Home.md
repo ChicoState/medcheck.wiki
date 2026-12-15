@@ -7,7 +7,7 @@ and help users to remember to take their medicaitons.
 
 ## UX Team Members
 
-* **[Erick Carrillo](https://erckcarrillo.github.io/ux-ErckCarrillo/)** - Competitive analysis, heuristic evaluation, personas/scenarios, wireframes
+* **[Erick Carrillo](https://erckcarrillo.github.io/ux-ErckCarrillo/)** - Competitive analysis, heuristic evaluation, personas/scenarios, wireframes, prototype
 * **[Dulina Liyanage](https://dulinal.github.io/ux-DulinaL/)** - Personas/scenarios, sketches and diagrams, Competitive analysis, heuristic evaluation, wireframes
 * **[Rainier Ring ](https://irainy22.github.io/ux-iRainy22/)** - Wireframes, Sketches, competitive analysis, heuristic Evaluation, personas and scenarios
 
@@ -17,7 +17,7 @@ and help users to remember to take their medicaitons.
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](Sketches-and-Diagrams/)
 * [Wireframes](Wireframes/)
-* [Prototype](#) - Coming Soon
+* [Prototype](Prototype/)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
