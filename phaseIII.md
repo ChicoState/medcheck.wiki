@@ -32,7 +32,7 @@ For task 4 we found that all 6 participants were successful in completing the ta
 
 The suggestions we got from users on how to improve our website varied quite a bit with some users suggesting visual improvements to our website regarding the sizing of buttons and textboxes, and other users expressing improvements to certain workflows, mainly the drug interaction and saved medication workflows. User suggested that drug interactions should be visible on the drug info page as well as the main interaction page, and one user also suggested that we should add the ability to share only certain medications from our saved medication page rather than all of them.
 
-https://docs.google.com/spreadsheets/d/1_-vmkAgoIoKUwIwlIrAY9FH4FcDgYt0TRtcqbaQTiDU/edit?usp=sharing
+[Findings Spreadsheet](https://docs.google.com/spreadsheets/d/1_-vmkAgoIoKUwIwlIrAY9FH4FcDgYt0TRtcqbaQTiDU/edit?usp=sharing)
 
 ## Conclusion
 
