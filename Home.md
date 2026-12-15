@@ -56,11 +56,11 @@ For this sprint we focused on creating wireframes for our sketches and evaluatin
 
 ***Executive Summary***
 
-Prototype was used as a **high fidelity** model of the medcheck website used to get **feedback** from real users
+Prototype was used as a **high fidelity** model of the medcheck website used to get **feedback** from real users.
 * **User pilot tests** were performed to assess websites **usability**
     * Users found **drug interaction workflow** to be slightly **confusing**
     * **saving** and **sharing medication** workflows where **easy to use**
     * websites **visual layout** needs improvement in terms of **icon sizing**
-* Efforts should be focused on implementing multiple ways to **access drug interaction information** from several **different page** to improve **error recovery**.
+* Efforts should be focused on implementing multiple ways to **access drug interaction information** from several **different pages** to improve **error recovery**.
 
 [Full phase III report](phaseIII/)
