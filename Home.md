@@ -9,7 +9,7 @@ and help users to remember to take their medicaitons.
 
 * **[Erick Carrillo](https://erckcarrillo.github.io/ux-ErckCarrillo/)** - Competitive analysis, heuristic evaluation, personas/scenarios, wireframes, prototype
 * **[Dulina Liyanage](https://dulinal.github.io/ux-DulinaL/)** - Personas/scenarios, sketches and diagrams, Competitive analysis, heuristic evaluation, wireframes, prototype
-* **[Rainier Ring ](https://irainy22.github.io/ux-iRainy22/)** - Wireframes, Sketches, competitive analysis, heuristic Evaluation, personas and scenarios, prototype
+* **[Rainier Ring ](https://irainy22.github.io/ux-iRainy22/)** - Moderated usability tests, Wireframes, Sketches, competitive analysis, heuristic Evaluation, personas, scenarios, and prototype
 
 
 # User-Centered Design Artifacts
