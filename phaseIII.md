@@ -7,7 +7,7 @@ For this third and final phase the UX team focused on performing several pilot t
 ## Methods
 
 For this phase the UX team performed pilot tests to assess the usability of our site and gain real user feedback. Pilot tests where performed
-in a group study room located in the Meriam Library on December 8, 2026 (n=6). Users for these tests consisted of classmates from our CSCI 431 class. Classmates volunteered by placing their name in one of the time slots associated with our pilot tests on a spreadsheet that contained all other UX teams pilot test slots. For these user tests we used a prototype that we constructed using our wireframes from the last phase in order to achieve a higher level of fidelity for our website.
+in a group study room located in the Meriam Library on December 8, 2026 (n=6). Users for these tests consisted of classmates from our CSCI 431 class. Classmates volunteered by placing their name in one of the time slots associated with our pilot tests on a [spreadsheet](https://docs.google.com/spreadsheets/d/1_-vmkAgoIoKUwIwlIrAY9FH4FcDgYt0TRtcqbaQTiDU/edit?usp=sharing) that contained all other UX teams pilot test slots. For these user tests we used a prototype that we constructed using our wireframes from the last phase in order to achieve a higher level of fidelity for our website.
 
 Prior to the user tests the UX team wrote a protocol that detailed the structure of the pilot test including the specific tasks that users would be asked to perform and questions designed to gain useful feedback from the users. The UX team also filled out an IRB  application, and wrote an informed consent form to be used for the pilot tests. Each UX team member also obtained CITI certification to ensure that we were well educated on the relevant standards associated with user testing. Each pilot test consisted of only one UX team member and one participant. Each team member moderated exactly two user pilot tests. 
 
@@ -31,8 +31,6 @@ For task 3 we found that all 6 participants were successful in completing the ta
 For task 4 we found that all 6 participants were successful in completing the task. The overall difficulty rating was just under very easy (M=4.8, SD=0.40). Users once again found that the buttons and workflow to accomplish this task was familiar and allowed them to draw from past experiences. The overall satisfaction rating for this task was just under very satisfying (M=4.8, SD=0.40). Users noted that that they were satisfied with the confirmation pop ups once they shared the medication list.
 
 The suggestions we got from users on how to improve our website varied quite a bit with some users suggesting visual improvements to our website regarding the sizing of buttons and textboxes, and other users expressing improvements to certain workflows, mainly the drug interaction and saved medication workflows. User suggested that drug interactions should be visible on the drug info page as well as the main interaction page, and one user also suggested that we should add the ability to share only certain medications from our saved medication page rather than all of them.
-
-[Findings Spreadsheet](https://docs.google.com/spreadsheets/d/1_-vmkAgoIoKUwIwlIrAY9FH4FcDgYt0TRtcqbaQTiDU/edit?usp=sharing)
 
 ## Conclusion
 
