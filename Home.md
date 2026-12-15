@@ -17,7 +17,7 @@ and help users to remember to take their medicaitons.
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](Sketches-and-Diagrams/)
 * [Wireframes](Wireframes/)
-* [Prototype](Prototype/)
+* [Prototype](https://www.figma.com/proto/soKDhA98FsWCkMmQ1oY3vT/Prototype?node-id=10-3&starting-point-node-id=10%3A3)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
