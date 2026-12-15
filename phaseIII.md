@@ -30,6 +30,6 @@ For task 3 we found that all 6 participants were successful in completing the ta
 
 ## Conclusion
 
-
+Overall, it seemed as though users were satisfied with the prototype as we averaged a rating of 4 for most tasks. The main task that was difficult was task 1, so improvements surrounding the task will be made. User feedback provided insight as to changes that can help improve their experience. These include adding a saved medication button on the drug/supplement information page, improving the saved medications page, adding a home button, letting users share specific medications, adding a visual indicator to show that saved medications can be expanded, clarity on the placeholder in the search bar as alcohol was confusing to users, and better UI scaling. These changes from users are highly valued as they would certainly improve the user experience of MedCheck. Users also confirmed certain aspects of the design that they thought should be kept, such as the layout of the pages, and the functionality of the search bar worked as they expected it to in their mind. Users also said that the feedback they would get from completing certain tasks gave them confirmation and confidence that they were on the right track. The share feature was something users also liked as they were familiar with the icons, making it a smooth process.  Using aspects of what users want to see improved and what users liked a better version of MedCheck is capable of being produced.
 
 # Caveats
